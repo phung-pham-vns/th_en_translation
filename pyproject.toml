@@ -1,0 +1,16 @@
+[project]
+name = "th-en-translation"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "google>=3.0.0",
+    "google-cloud-translate>=3.21.1",
+    "pandas>=2.3.1",
+]
+
+[tool.uv.workspace]
+members = [
+    "my-project",
+]
