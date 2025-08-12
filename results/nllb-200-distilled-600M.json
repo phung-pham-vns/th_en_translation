@@ -1,0 +1,1127 @@
+[
+    {
+        "thai": "ใบทุเรียนมีระยะเติบโตใดบ้าง",
+        "english": "What are the key stages of durian leaf development?",
+        "predict": " What is the stage of growth of the turtle leaves?",
+        "time_second": 0.8590750694274902,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.25,
+                "explanation": "The translation correctly identifies the general question structure ('What is the stage of growth of the X?'), but critically mistranslates 'ใบทุเรียน' (durian leaves) as 'turtle leaves'. This is a major factual error that renders the translation largely incorrect and misleading. Additionally, it uses singular 'stage' instead of plural 'stages' implied by 'ใดบ้าง', which is a minor error compared to the 'turtle' mistake."
+            },
+            "BLEU": {
+                "score": 0.05300156689756295
+            }
+        }
+    },
+    {
+        "thai": "อธิบายการเปลี่ยนแปลงของผลทุเรียนที่อยู่ในระยะกระป๋องนม",
+        "english": "Explain the changes in durian fruit during the Medium Fruit stage",
+        "predict": "Explain the change in the yield of grains in the lactation phase.",
+        "time_second": 0.6099281311035156,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.05,
+                "explanation": "The translation is almost entirely incorrect. While 'Explain the change in' is somewhat accurate, the key subject 'durian fruit' (ผลทุเรียน) is mistranslated as 'yield of grains', which is a severe error. Furthermore, the specific agricultural term 'ระยะกระป๋องนม' (Medium Fruit stage for durian) is completely misinterpreted as 'lactation phase', making the translation nonsensical and irrelevant to the original context. The meaning is completely lost."
+            },
+            "BLEU": {
+                "score": 0.07347053125977879
+            }
+        }
+    },
+    {
+        "thai": "ระยะเวลาปกติสำหรับการพัฒนาผลทุเรียนหลังการผสมเกสรนานเท่าไร",
+        "english": "What is the typical time frame for durian fruit development after pollination?",
+        "predict": "How long is the normal period of time for improving graduate outcomes after graduation?",
+        "time_second": 0.771364688873291,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.0,
+                "explanation": "The translation completely misunderstands the core subject and context of the sentence. 'ผลทุเรียน' (durian fruit) is incorrectly translated as 'graduate outcomes', and 'การผสมเกสร' (pollination) is incorrectly translated as 'graduation'. While the initial phrase 'How long is the normal period of time' is partially correct, the complete misinterpretation of key nouns renders the entire translation nonsensical and irrelevant to the source."
+            },
+            "BLEU": {
+                "score": 0.06917184228205472
+            }
+        }
+    },
+    {
+        "thai": "ใช้แพโคลบิวทราโซลกระตุ้นให้ทุเรียนออกผลนอกฤดูอย่างไร",
+        "english": "How is paclobutrazol used for off-season durian production?",
+        "predict": "How do you use pacolbytrazol to stimulate students to produce extra-season results?",
+        "time_second": 0.6352818012237549,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.25,
+                "explanation": "The translation fundamentally misunderstands the core subject of the sentence. 'ทุเรียน' (durian) is incorrectly translated as 'students', which completely changes the meaning from agriculture to education. There's also a typo in the chemical name 'pacolbytrazol' instead of 'paclobutrazol'. While the overall question structure is maintained ('How do you use...'), the critical errors in terminology and subject matter make the translation largely incorrect and misleading."
+            },
+            "BLEU": {
+                "score": 0.03673526562988939
+            }
+        }
+    },
+    {
+        "thai": "อธิบายลักษณะของใบทุเรียนแก่",
+        "english": "Describe the characteristics of mature durian leaves",
+        "predict": "Describe the characteristics of the certificate as follows:",
+        "time_second": 0.3900949954986572,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.5,
+                "explanation": "The model correctly translates 'Describe the characteristics of' (อธิบายลักษณะของ) but completely misunderstands 'ใบทุเรียนแก่' (mature durian leaves), translating it as 'the certificate as follows'. This is a major error as 'ใบ' in this context means 'leaf', not 'certificate', and 'แก่' means 'mature/old', not 'as follows'. The core subject of the sentence is entirely mistranslated."
+            },
+            "BLEU": {
+                "score": 0.29847458960098217
+            }
+        }
+    },
+    {
+        "thai": "จะวินิจฉัยโรคแอนแทรคโนสบนใบทุเรียนได้อย่างไร",
+        "english": "How can we identify anthracnose disease on durian leaves?",
+        "predict": " How to diagnose anotrachnosis on a sheet of paper?",
+        "time_second": 0.5466299057006836,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.25,
+                "explanation": "The translation correctly identifies the interrogative structure ('How to diagnose') and the core verb 'diagnose'. However, it misspellings 'anthracnose' as 'anotrachnosis' and, critically, mistranslates 'ใบทุเรียน' (durian leaves) as 'a sheet of paper', completely altering the meaning and context of the sentence from plant pathology to something nonsensical. It also entirely misses the word 'durian'."
+            },
+            "BLEU": {
+                "score": 0.05522397783539471
+            }
+        }
+    },
+    {
+        "thai": "ผู้ส่งออกควรจัดการทดสอบแคดเมียมและ Basic Yellow 2 ก่อนส่งทุเรียนไปจีนอย่างไร",
+        "english": "How should exporters handle testing for cadmium and Basic Yellow 2 before exporting durian to China?",
+        "predict": "How should the exporter handle the cadmium and Basic Yellow 2 tests before sending students to China?",
+        "time_second": 0.6759872436523438,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.4,
+                "explanation": "The translation correctly captures the first part of the question regarding how exporters should handle tests for cadmium and Basic Yellow 2. However, it critically mistranslates 'ทุเรียน' (durian, the fruit) as 'students', which fundamentally alters the meaning and context of the entire sentence, making it nonsensical in relation to the original source."
+            },
+            "BLEU": {
+                "score": 0.3092852090394753
+            }
+        }
+    },
+    {
+        "thai": "เหตุใดจึงใช้แพโคลบิวทราโซลกระตุ้นทุเรียนให้ออกผลนอกฤดู",
+        "english": "Why is paclobutrazol used for off-season durian production?",
+        "predict": "Why, then, is the use of pacolbytrazole to stimulate crops to produce off-season produce?",
+        "time_second": 0.8611671924591064,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.45,
+                "explanation": "The translation correctly identifies the interrogative ('Why') and the concept of stimulating off-season production. However, it contains two significant errors: the chemical 'paclobutrazol' is misspelled as 'pacolbytrazole', and the specific fruit 'ทุเรียน' (durian) is incorrectly generalized to 'crops', losing critical information. The phrasing is also slightly less concise than the reference."
+            },
+            "BLEU": {
+                "score": 0.032342452920962154
+            }
+        }
+    },
+    {
+        "thai": "ประเมินความสุกของทุเรียนด้วยการดูปากปลิงได้อย่างไร",
+        "english": "How to assess durian ripeness with the abscission zone?",
+        "predict": "How can you assess the student's enthusiasm by looking at a whale's mouth?",
+        "time_second": 0.7058811187744141,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.0,
+                "explanation": "The translation is completely incorrect. The model mistranslated 'ทุเรียน' (durian) as 'student', 'ความสุก' (ripeness) as 'enthusiasm', and 'ปากปลิง' (a specific term for the durian abscission zone, literally 'leech mouth') as 'a whale's mouth'. The entire meaning and context of the sentence are lost, making the prediction nonsensical in relation to the source."
+            },
+            "BLEU": {
+                "score": 0.04016138436407654
+            }
+        }
+    },
+    {
+        "thai": "ทำไมถึงใช้อีทีฟอนกับทุเรียนที่เก็บเกี่ยวแล้ว",
+        "english": "Why use ethephon on harvested durians?",
+        "predict": "Why not use the phone with the students who have already reaped the harvest?",
+        "time_second": 0.6123561859130859,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.0,
+                "explanation": "The predicted translation is completely wrong. It mistranslates 'อีทีฟอน' (ethephon) as 'the phone' and 'ทุเรียน' (durian) as 'the students'. It also adds a 'not' that changes the meaning, and the overall context is entirely lost. There is no semantic resemblance to the original Thai or the correct English translation."
+            },
+            "BLEU": {
+                "score": 0.034585921141027355
+            }
+        }
+    },
+    {
+        "thai": "อาการหลักของโรคแอนแทรคโนสดอกทุเรียนมีอะไรบ้าง",
+        "english": "What are the main symptoms of durian flower anthracnose disease?",
+        "predict": "What are some of the main symptoms of endocrine disorder?",
+        "time_second": 0.6838688850402832,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.15,
+                "explanation": "The translation preserves the initial interrogative structure 'What are the main symptoms of', but completely mistranslates the specific disease 'โรคแอนแทรคโนสดอกทุเรียน' (durian flower anthracnose disease) as 'endocrine disorder'. This is a critical error that changes the entire meaning and context of the question, rendering the translation largely incorrect and unusable despite the fluent English structure."
+            },
+            "BLEU": {
+                "score": 0.28997844147152074
+            }
+        }
+    },
+    {
+        "thai": "ความสำคัญของน้ำหนักเนื้อแห้งในทุเรียนส่งออกคืออะไร",
+        "english": "What is the importance of dry matter content amount in durian for export?",
+        "predict": "What is the importance of dry meat weight in the export curriculum?",
+        "time_second": 0.47922396659851074,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.35,
+                "explanation": "The translation correctly captures the initial phrase \"What is the importance of\". However, it makes two significant errors:\n1.  \"น้ำหนักเนื้อแห้ง\" (dry matter content/weight) is translated as \"dry meat weight\". While \"dry\" and \"weight\" are correct, \"meat\" is an inaccurate and awkward term for durian pulp/flesh in this context. The correct technical term is \"dry matter content\".\n2.  \"ในทุเรียนส่งออก\" (in durian for export) is completely mistranslated as \"in the export curriculum\". This is a major error, changing the core subject from durian export quality to an irrelevant concept of a curriculum, making the latter part of the sentence nonsensical and incorrect."
+            },
+            "BLEU": {
+                "score": 0.389997525287991
+            }
+        }
+    },
+    {
+        "thai": "เหตุใดการค้ำยันกิ่ง (การผูก) จึงจำเป็นสำหรับต้นทุเรียนที่กำลังพัฒนาผล",
+        "english": "Why is branch support (tying) necessary for durian trees during fruit development?",
+        "predict": "Why is the emphasis on jingking so important for growing seedlings?",
+        "time_second": 0.5530319213867188,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.1,
+                "explanation": "The translation is largely incorrect. Key terms like 'branch support (tying)' (การค้ำยันกิ่ง (การผูก)) were mistranslated as 'emphasis on jingking', 'durian trees' (ต้นทุเรียน) became 'growing seedlings', and 'fruit development' (พัฒนาผล) was entirely missed. While the interrogative structure 'Why is... so important for...' is somewhat preserved, the core meaning and specific subject matter of the original sentence are completely lost."
+            },
+            "BLEU": {
+                "score": 0.06272848091762075
+            }
+        }
+    },
+    {
+        "thai": "ใบทุเรียนแก่มีลักษณะใดที่แตกต่างจากใบอ่อน",
+        "english": "What characteristics distinguish mature durian leaves from young leaves?",
+        "predict": " What distinguishes an old turtle from a weaker leaf?",
+        "time_second": 0.5427861213684082,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.15,
+                "explanation": "The translation fundamentally misinterprets key nouns and concepts. 'ใบทุเรียนแก่' (mature durian leaves) is mistranslated as 'an old turtle', which is a severe factual error. 'ใบอ่อน' (young leaves) is incorrectly translated as 'a weaker leaf', changing the meaning and missing the noun 'leaves' in the second instance. While the interrogative structure 'What distinguishes X from Y?' is somewhat preserved, the content of X and Y is almost entirely wrong, rendering the translation nonsensical in context."
+            },
+            "BLEU": {
+                "score": 0.05522397783539471
+            }
+        }
+    },
+    {
+        "thai": "การกำจัดเพลี้ยไก่แจ้ทุเรียนในสวนต้องทำอย่างไร",
+        "english": "How can durian psyllids be controlled effectively in the orchard?",
+        "predict": "What should be done to get rid of chicken pox in the garden?",
+        "time_second": 0.48996400833129883,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.25,
+                "explanation": "The translation fundamentally misunderstands the core terminology. 'เพลี้ยไก่แจ้ทุเรียน' (durian psyllids, a plant pest) is incorrectly translated as 'chicken pox' (a human disease). This critical error completely alters the meaning of the sentence, rendering it nonsensical in the original context. While some general structure and parts like 'get rid of' and 'in the garden' are present, the mistranslation of the key subject matter leads to a very low score."
+            },
+            "BLEU": {
+                "score": 0.06754312828675707
+            }
+        }
+    },
+    {
+        "thai": "การวัดปริมาณน้ำหนักเนื้อแห้งมีส่วนในการควบคุมคุณภาพทุเรียนที่โรงคัดบรรจุอย่างไร",
+        "english": "How does dry matter content testing figure into durian quality control at the packing house?",
+        "predict": "Measuring the weight of dried meat plays a role in controlling the quality of pupils at the factory.",
+        "time_second": 0.9806921482086182,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.1,
+                "explanation": "The translation contains critical errors that severely distort the meaning. The most significant error is the mistranslation of 'ทุเรียน' (durian) as 'pupils,' which renders the sentence nonsensical and completely changes the subject. Additionally, 'ปริมาณน้ำหนักเนื้อแห้ง' (dry matter content) is inaccurately translated as 'weight of dried meat,' missing the correct technical term. 'โรงคัดบรรจุ' (packing house) is also less precisely translated as 'factory.' While some grammatical structure is preserved, the fundamental terminology errors make this translation of very poor quality and largely incomprehensible in the original context."
+            },
+            "BLEU": {
+                "score": 0.04480836160121357
+            }
+        }
+    },
+    {
+        "thai": "สภาพแวดล้อมใดส่งเสริมให้ต้นทุเรียนติดดอก",
+        "english": "What environmental conditions promote flower induction in durian trees?",
+        "predict": "What environment promotes the flowering of trees?",
+        "time_second": 0.46033596992492676,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.6,
+                "explanation": "The predicted translation preserves the general meaning and fluency. However, it loses crucial specific information by translating 'ต้นทุเรียน' (durian tree) simply as 'trees,' which is a significant factual inaccuracy. The ground truth's 'flower induction' is also a more precise and technical term for 'ติดดอก' in this context than the model's 'flowering,' though the latter is not entirely incorrect."
+            },
+            "BLEU": {
+                "score": 0.09519340818348469
+            }
+        }
+    },
+    {
+        "thai": "ข้อกำหนดสำหรับการจดทะเบียนสวนทุเรียนเพื่อส่งออกมีอะไรบ้าง",
+        "english": "What are the requirements for registering durian farms for export?",
+        "predict": "What are the rules for registering a kindergarten for export?",
+        "time_second": 0.3998889923095703,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.15,
+                "explanation": "The translation is largely incorrect due to a critical mistranslation of 'สวนทุเรียน' (durian farm) as 'a kindergarten'. This completely changes the meaning and subject of the sentence, rendering it nonsensical in context. While some phrases like 'What are the rules for registering' and 'for export' are grammatically correct, the core subject is fundamentally wrong, leading to a very low score."
+            },
+            "BLEU": {
+                "score": 0.2665837681702885
+            }
+        }
+    },
+    {
+        "thai": "หน่วยงานใดอนุมัติรายชื่อสวนทุเรียนและโรงคัดบรรจุไทยที่มีสิทธิ์ส่งออกไปจีน",
+        "english": "Which authority approves the list of Thai durian orchards and packing houses eligible for export to China?",
+        "predict": " Any authority that has approved a list of Thai nursery gardens and packing shops with the right to export to China.",
+        "time_second": 0.8565249443054199,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.3,
+                "explanation": "The translation fails to preserve the interrogative nature of the source sentence, turning a question ('Which authority?') into a statement ('Any authority that has approved...'). Furthermore, 'สวนทุเรียน' (durian orchard) is incorrectly translated as 'nursery gardens', which fundamentally changes the meaning. 'Packing shops' instead of 'packing houses' is also a less accurate term. These significant errors in meaning and terminology result in a low score."
+            },
+            "BLEU": {
+                "score": 0.1299080632357416
+            }
+        }
+    },
+    {
+        "thai": "น้ำหนักเนื้อแห้งขั้นต่ำที่กำหนดสำหรับทุเรียนหมอนทองส่งออกคือเท่าไร",
+        "english": "What is the minimum dry matter content amount required in Monthong durians for export?",
+        "predict": "What is the minimum dry meat weight prescribed for turkeys to be exported?",
+        "time_second": 0.6258420944213867,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.15,
+                "explanation": "The translation completely mistranslates \"ทุเรียนหมอนทอง\" (Monthong durian) as \"turkeys,\" which is a critical and nonsensical error that changes the entire subject and meaning of the sentence. While some other parts are correctly translated (e.g., \"What is the minimum,\" \"prescribed,\" \"for export\"), this central error makes the translation unusable and highly misleading."
+            },
+            "BLEU": {
+                "score": 0.26924333182417304
+            }
+        }
+    },
+    {
+        "thai": "ลักษณะภายนอกที่บ่งบอกว่าทุเรียนสุกและพร้อมเก็บเกี่ยวมีอะไรบ้าง",
+        "english": "What are the visible signs that indicate durians are ripe and ready to harvest?",
+        "predict": "What are some of the outward traits that indicate that the turkeys are ripe and ready to harvest?",
+        "time_second": 0.8331990242004395,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.25,
+                "explanation": "The translation correctly identifies the question structure, 'outward traits,' and 'ripe and ready to harvest.' However, it makes a critical error by mistranslating 'ทุเรียน' (durian) as 'turkeys.' This fundamental error changes the entire subject of the sentence and makes the translation factually incorrect and misleading."
+            },
+            "BLEU": {
+                "score": 0.37903259135181494
+            }
+        }
+    },
+    {
+        "thai": "สารเคมีใดที่ใช้ส่งเร่งให้ทุเรียนสุกสม่ำเสมอหลังเก็บเกี่ยว",
+        "english": "Which chemicals are used to promote uniform ripening of durians after harvest?",
+        "predict": " Any chemical that is used to speed up crop rotation after harvesting.",
+        "time_second": 0.6017520427703857,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.25,
+                "explanation": "The translation suffers from a critical error by mistranslating \"ทุเรียนสุกสม่ำเสมอ\" (uniform durian ripening) as \"crop rotation\". This completely alters the meaning and makes the sentence nonsensical in context. While parts like \"Any chemical that is used to speed up\" and \"after harvesting\" are somewhat correct, the fundamental misunderstanding of the main subject and action severely reduces the quality."
+            },
+            "BLEU": {
+                "score": 0.06837203339116284
+            }
+        }
+    },
+    {
+        "thai": "ศัตรูพืชหลักที่เจาะเข้าไปในเมล็ดและทำให้เนื้อทุเรียนเสียคืออะไร",
+        "english": "What are the main pests that bore into the seed and damage the durian flesh?",
+        "predict": "What is the main enemy plant that penetrates the seeds and spoils turtle meat?",
+        "time_second": 0.688805103302002,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.2,
+                "explanation": "The translation has severe errors in key terminology. 'ศัตรูพืช' (pest) is translated as 'enemy plant', which is unnatural and less accurate. Most critically, 'ทุเรียน' (durian) is mistranslated as 'turtle meat', which completely changes the subject of the sentence and makes the translation nonsensical. While some parts like 'What is the main' and 'penetrates the seeds' are acceptable, the core meaning is lost due to these major errors."
+            },
+            "BLEU": {
+                "score": 0.06725321874176006
+            }
+        }
+    },
+    {
+        "thai": "ต้องระบุข้อมูลใดบ้างบนบรรจุภัณฑ์ทุเรียนส่งออกเพื่อให้รองรับการตรวจสอบย้อนกลับ",
+        "english": "What information must be included on the export packaging of durians to support traceability?",
+        "predict": "What kind of information is required to be identified on a student's package to qualify for re-examination?",
+        "time_second": 0.7885549068450928,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.05,
+                "explanation": "The predicted translation completely misunderstands the core subject and purpose of the sentence. It translates 'บรรจุภัณฑ์ทุเรียนส่งออก' (export durian packaging) as 'a student's package' and 'การตรวจสอบย้อนกลับ' (traceability) as 're-examination'. While the initial phrase 'What kind of information is required to be identified' is structurally similar to the start of the ground truth, the critical terminology and subject matter are entirely incorrect, rendering the translation meaningless in context. It's a complete hallucination of key entities."
+            },
+            "BLEU": {
+                "score": 0.03493384182186994
+            }
+        }
+    },
+    {
+        "thai": "อาการของโรครากเน่าโคนเน่าทุเรียนที่เกิดจากเชื้อรา Phytophthora palmivora คืออะไร",
+        "english": "What are the symptoms of root rot and foot rot caused by Phytophthora palmivora in durian trees?",
+        "predict": "What are the symptoms of coronary artery disease caused by the fungus Phytophthora palmivora?",
+        "time_second": 0.710460901260376,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.2,
+                "explanation": "The translation correctly identifies the question type ('What are the symptoms of...') and the pathogen ('Phytophthora palmivora' and 'fungus'). However, it critically mistranslates 'โรครากเน่าโคนเน่าทุเรียน' (durian root rot and foot rot disease) as 'coronary artery disease', which is a completely different medical condition affecting humans, not plants. It also completely misses the host 'ทุเรียน' (durian). This fundamental error in terminology and context makes the translation largely incorrect and misleading."
+            },
+            "BLEU": {
+                "score": 0.2650823155191419
+            }
+        }
+    },
+    {
+        "thai": "ทำไมจึงต้องมีระบบใบรับรองสุขอนามัยพืชอิเล็กทรอนิกส์ในการส่งออกทุเรียน",
+        "english": "What is the purpose of the e-Phytosanitary Certificate system in durian export?",
+        "predict": "Why is there a need for an electronic plant health certification system for the export of tutorials?",
+        "time_second": 0.6762807369232178,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.4,
+                "explanation": "The translation correctly captures the question structure ('Why is there a need for') and accurately translates 'electronic plant health certification system'. However, it critically mistranslates 'ทุเรียน' (durian) as 'tutorials', which completely alters the meaning of the sentence and makes it nonsensical in context."
+            },
+            "BLEU": {
+                "score": 0.0336131839383324
+            }
+        }
+    },
+    {
+        "thai": "ควรให้น้ำเท่าไรในระยะที่ทุเรียนเริ่มติดผล",
+        "english": "How much water should be given during the early fruit-setting stage in durian cultivation?",
+        "predict": "How much water should be given during the period when the seedlings are beginning to bear fruit?",
+        "time_second": 0.6284239292144775,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.65,
+                "explanation": "The translation correctly conveys the question about water and the timing of fruit production. However, it mistranslates 'ทุเรียน' (durian, referring to the tree/plant) as 'the seedlings'. This is inaccurate in context, as seedlings are typically too young to begin bearing fruit, which refers to a mature stage of the durian plant."
+            },
+            "BLEU": {
+                "score": 0.4005274484725572
+            }
+        }
+    },
+    {
+        "thai": "ควรตรวจหาเพลี้ยไฟพริกในสวนทุเรียนบ่อยแค่ไหน",
+        "english": "How often should durian orchards be inspected for thrips?",
+        "predict": "How often should you check for pepper spray in the nursery?",
+        "time_second": 0.49203991889953613,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.15,
+                "explanation": "The translation correctly captures the opening question structure ('How often should'), but critically mistranslates two key terms. 'เพลี้ยไฟพริก' (chilli thrips, a type of pest) is mistranslated as 'pepper spray', and 'สวนทุเรียน' (durian orchard) is mistranslated as 'the nursery'. These errors completely alter the meaning and context of the sentence, making the translation highly inaccurate."
+            },
+            "BLEU": {
+                "score": 0.14323145079400493
+            }
+        }
+    },
+    {
+        "thai": "ในพื้นที่ผลิตทุเรียนจำเป็นต้องมีข้อกำหนดด้านสุขาภิบาลใด",
+        "english": "What sanitation practices are required in durian production areas?",
+        "predict": "In the area of crop production, it is necessary to have health standards in place.",
+        "time_second": 0.5683882236480713,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.35,
+                "explanation": "The prediction fails to capture the specific crop 'ทุเรียน' (durian), generalizing it to 'crop production'. Crucially, it also misses the interrogative nature of the original Thai sentence (indicated by 'ใด'), translating it as a declarative statement instead of a question. The term 'สุขาภิบาล' is rendered as 'health standards' instead of the more precise 'sanitation practices'. While some parts are grammatically correct, the significant loss of specific information and the incorrect sentence type make it a poor translation."
+            },
+            "BLEU": {
+                "score": 0.02719665272174911
+            }
+        }
+    },
+    {
+        "thai": "ทุเรียนที่จะส่งออกไปจีนจะมีค่าปริมาณสารพิษตกค้างสูงสุดได้เท่าไหร่",
+        "english": "What is the maximum residue limits for durians to be exported to China?",
+        "predict": "How many students to send to China will have the maximum amount of pollutants?",
+        "time_second": 0.5522539615631104,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.05,
+                "explanation": "The translation is critically flawed. The most significant error is the mistranslation of 'ทุเรียน' (durian) as 'students', which completely alters the subject and meaning of the sentence. While 'to send to China' and 'maximum amount of pollutants' retain some lexical similarity to parts of the original, the core subject error makes the translation unintelligible and irrelevant to the source content."
+            },
+            "BLEU": {
+                "score": 0.08225964699966554
+            }
+        }
+    },
+    {
+        "thai": "เพลี้ยแป้งส่งผลต่อคุณภาพผลทุเรียนอย่างไร",
+        "english": "Explain how mealybugs affect the quality of durian fruit.",
+        "predict": "How does reading affect the quality of the student's results?",
+        "time_second": 0.40259671211242676,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.1,
+                "explanation": "The predicted translation completely mistranslates the subject ('เพลี้ยแป้ง' - mealybugs vs 'reading') and the object ('ผลทุเรียน' - durian fruit vs 'student's results'). While the general question structure 'How does X affect the quality of Y?' is preserved, the core meaning and all key terminology are incorrect, rendering the translation meaningless in context."
+            },
+            "BLEU": {
+                "score": 0.23462350320528005
+            }
+        }
+    },
+    {
+        "thai": "ปริมาณน้ำหนักเนื้อแห้งมีความสำคัญต่อคุณภาพของทุเรียนส่งออกอย่างไร",
+        "english": "How is dry matter content amount important to the quality of durians for export?",
+        "predict": "The amount of dry meat weighs is important to the quality of the student shipments.",
+        "time_second": 0.5521349906921387,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.25,
+                "explanation": "The translation contains multiple critical errors. 'Durian' (ทุเรียน) is incorrectly translated as 'student', making the sentence nonsensical. The technical term 'dry matter content' (ปริมาณน้ำหนักเนื้อแห้ง) is poorly translated as 'dry meat weighs'. Crucially, the interrogative nature of the original sentence ('How is...') is entirely lost, as the predicted translation is a declarative statement."
+            },
+            "BLEU": {
+                "score": 0.25748661016289676
+            }
+        }
+    },
+    {
+        "thai": "การควบคุมการสุกด้วยอีทีฟอนมีประโยชน์อย่างไร",
+        "english": "What are the benefits of ripening control using ethephon?",
+        "predict": "How is it helpful to control interference with the ETF?",
+        "time_second": 0.8538439273834229,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.1,
+                "explanation": "The translation suffers from critical mistranslations of key terms. 'การสุก' (ripening) was incorrectly translated as 'interference', and 'อีทีฟอน' (Ethephon, a specific chemical) was mistranslated as 'ETF', likely referring to something completely unrelated like Exchange Traded Funds. These errors lead to a complete loss of the original meaning, making the predicted translation irrelevant to the source content. While 'control' was correctly identified and the question structure somewhat maintained, the core subject matter is entirely wrong."
+            },
+            "BLEU": {
+                "score": 0.049323515694897076
+            }
+        }
+    },
+    {
+        "thai": "ข้อกำหนดพิ้นฐานสำหรับโรงคัดบรรจุทุเรียนที่ส่งออกไปจีนมีอะไรบ้าง",
+        "english": "What are the minimum requirements for packing houses exporting durians to China?",
+        "predict": "What are the basic requirements for student packaging companies exporting to China?",
+        "time_second": 0.547360897064209,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.2,
+                "explanation": "The translation correctly identifies the question structure and translates 'ข้อกำหนดพื้นฐาน' as 'basic requirements' (which is acceptable, though 'minimum requirements' from the reference is also good). However, it makes two critical errors: 1. It mistranslates 'โรงคัดบรรจุ' (packing house/facility) as 'student packaging companies', adding the completely incorrect and hallucinated word 'student'. 2. It entirely omits 'ทุเรียน' (durians), which is the key product being exported, fundamentally changing the subject of the sentence. These errors significantly distort the meaning, making the translation largely inaccurate."
+            },
+            "BLEU": {
+                "score": 0.2262944003945279
+            }
+        }
+    },
+    {
+        "thai": "ทำไมจึงต้องมีสติกเกอร์ติดไว้ที่ก้านทุเรียน",
+        "english": "What is the purpose of the durian stem sticker?",
+        "predict": "Why is there a sticker attached to the students?",
+        "time_second": 0.4328598976135254,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.1,
+                "explanation": "The translation completely mistranslates 'ก้านทุเรียน' (durian stem) as 'students', which changes the entire meaning of the sentence and makes it nonsensical. While the initial phrasing 'Why is there a sticker attached to the' is somewhat accurate, the core subject of the sentence is entirely wrong."
+            },
+            "BLEU": {
+                "score": 0.05934202609760488
+            }
+        }
+    },
+    {
+        "thai": "อธิบายระบบหมุนเวียนอากาศที่ใช้ระหว่างขนส่งทุเรียนในตู้คอนเทนเนอร์",
+        "english": "Explain the airflow system used in durian containers in transit.",
+        "predict": "Describe the air circulation system used during the transport of pupils in container containers.",
+        "time_second": 0.6054787635803223,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.25,
+                "explanation": "The translation makes a critical error by mistranslating 'ทุเรียน' (durian) as 'pupils', which completely changes the meaning and subject of the sentence. While some parts like 'describe' for 'explain' and 'air circulation system' for 'airflow system' are acceptable, and the general structure is retained, the core factual error renders the translation largely incorrect and misleading. Additionally, 'in container containers' is redundant and awkward for 'ในตู้คอนเทนเนอร์' (in containers)."
+            },
+            "BLEU": {
+                "score": 0.06917184228205472
+            }
+        }
+    },
+    {
+        "thai": "โรงคัดบรรจุต้องปฏิบัติตามมาตรฐานการเกษตรไทยใดบ้างเพื่อให้ส่งออกทุเรียนไปจีนได้",
+        "english": "What Thai agricultural standards must packing houses comply with to export durians to China?",
+        "predict": "Packaging factories must comply with some of Thailand's agricultural standards in order to export students to China.",
+        "time_second": 0.832409143447876,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.15,
+                "explanation": "The translation has multiple critical errors. It fails to convey the interrogative nature of the original sentence, replacing 'What Thai agricultural standards' with 'some of Thailand's agricultural standards'. More critically, it mistranslates 'ทุเรียน' (durian) as 'students', which completely changes the meaning and makes the sentence nonsensical. While some phrases like 'must comply with' are correct, the core meaning is lost due to these significant errors."
+            },
+            "BLEU": {
+                "score": 0.08847487574766279
+            }
+        }
+    },
+    {
+        "thai": "ทำไมจึงต้องเก็บเกี่ยวทุเรียนที่มีน้ำหนักเนื้อแห้งในปริมาณเหมาะสมต่อการส่งออก",
+        "english": "Why must durians be harvested when they have enough dry matter content amount for export?",
+        "predict": "Why is it necessary to harvest turmeric with dry meat weight in the right quantity for export?",
+        "time_second": 0.7320601940155029,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.25,
+                "explanation": "The translation commits a critical error by mistranslating 'ทุเรียน' (durian) as 'turmeric', which completely changes the subject of the sentence and makes it factually incorrect and nonsensical. Additionally, 'น้ำหนักเนื้อแห้ง' (dry matter content) is translated as 'dry meat weight', which is less idiomatic and accurate for agricultural produce quality assessment compared to 'dry matter content'. While some parts like 'Why', 'harvest', 'necessary', and 'for export' are correctly translated, the major subject error significantly detracts from the quality."
+            },
+            "BLEU": {
+                "score": 0.09083627868206413
+            }
+        }
+    },
+    {
+        "thai": "สารเคมีใดใช้กระตุ้นทุเรียนให้ออกดอกนอกฤดู",
+        "english": "What chemical is used to induce off-season flowering in durian trees?",
+        "predict": "What chemicals are used to stimulate seedlings to bloom out of season?",
+        "time_second": 0.5328187942504883,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.65,
+                "explanation": "The translation correctly identifies the use of chemicals to stimulate out-of-season blooming. However, it mistranslates \"ทุเรียน\" (durian trees/fruit) as \"seedlings,\" which significantly alters the meaning of the sentence. While seedlings are young durian plants, the context of inducing flowering usually refers to mature trees for fruit production, not young seedlings. This is a factual error in the subject of the action."
+            },
+            "BLEU": {
+                "score": 0.07347053125977879
+            }
+        }
+    },
+    {
+        "thai": "ในตู้คอนเทนเนอร์บรรจุทุเรียนส่งออก ควรรักษาอุณหภูมิไว้ที่เท่าไร",
+        "english": "In durian shipping containers, what temperature should be maintained?",
+        "predict": "In a container container container, the shipping student must keep as much temperature as possible.",
+        "time_second": 0.6446578502655029,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.15,
+                "explanation": "The translation is largely incorrect and fails to preserve the original meaning. Key errors include: repeating 'container' three times ('container container container'); completely missing 'durian'; mistranslating 'ส่งออก' (export/shipping) as 'shipping student', which is a significant hallucination; and severely misinterpreting 'เท่าไร' (what/how much) as 'as much temperature as possible', changing a specific temperature query into a maximization statement. Only a few words like 'in', 'container' (singular), and 'temperature' are correctly translated, but the overall sentence is nonsensical and conveys a different meaning."
+            },
+            "BLEU": {
+                "score": 0.032342452920962154
+            }
+        }
+    },
+    {
+        "thai": "วิธีที่แนะนำสำหรับการคำนวณน้ำหนักเนื้อแห้งในเนื้อทุเรียนคือวิธีใด",
+        "english": "What is the recommended method for calculating the amount of dry matter content in durian pulp?",
+        "predict": "What is the recommended method for calculating the dry meat weight in turkey meat?",
+        "time_second": 0.5489969253540039,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.25,
+                "explanation": "The translation correctly identifies the question structure ('What is the recommended method for calculating...') and partially translates 'น้ำหนักเนื้อแห้ง' (dry matter content) as 'dry meat weight', which is acceptable but less precise. However, it makes a critical error by translating 'ในเนื้อทุเรียน' (in durian pulp/flesh) as 'in turkey meat', which completely changes the subject of the sentence and renders the translation largely nonsensical in context. This severe mistranslation of a key term significantly reduces the quality."
+            },
+            "BLEU": {
+                "score": 0.4509839548479583
+            }
+        }
+    },
+    {
+        "thai": "ระบบออนไลน์ใดที่ผู้ส่งออกไทยต้องใช้เพื่อขอใบรับรองสุขอนามัยพืช",
+        "english": "What online system must Thai exporters use to apply for a phytosanitary certificate?",
+        "predict": "Any online system that a Thai exporter needs to use to apply for a plant health certificate.",
+        "time_second": 0.5591309070587158,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.55,
+                "explanation": "The translation fails to convey the interrogative nature of the original Thai sentence, rendering it as a clause or fragment (\"Any online system that...\") rather than a direct question (\"What online system...?\"). This fundamentally alters the sentence type and meaning. Additionally, 'plant health certificate' is less precise than the standard technical term 'phytosanitary certificate'."
+            },
+            "BLEU": {
+                "score": 0.24623953025272619
+            }
+        }
+    },
+    {
+        "thai": "วัตถุประสงค์ของการทดสอบสารเคมีตกค้างในทุเรียนเพื่อส่งออกคืออะไร",
+        "english": "What is the purpose of residue testing in exported durians?",
+        "predict": "What is the purpose of testing the chemicals commonly found in a classroom for export?",
+        "time_second": 0.581517219543457,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.2,
+                "explanation": "The translation correctly identifies the question structure ('What is the purpose of testing...') and the 'for export' phrase. However, it completely mistranslates 'สารเคมีตกค้างในทุเรียน' (chemical residues in durian) as 'the chemicals commonly found in a classroom'. This is a severe error, introducing a hallucination ('classroom') and fundamentally changing the meaning and context of the sentence, making it largely nonsensical in relation to the original."
+            },
+            "BLEU": {
+                "score": 0.25748661016289676
+            }
+        }
+    },
+    {
+        "thai": "ควรจัดวางทุเรียนในคอนเทนเนอร์อย่างไรเพื่อให้อากาศหมุนเวียนอย่างเหมาะสม",
+        "english": "How should durians be arranged in containers to ensure proper airflow?",
+        "predict": "How should the tuition be placed in a container so that the air circulates properly?",
+        "time_second": 0.6544251441955566,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.3,
+                "explanation": "The model critically mistranslated 'ทุเรียน' (durian) as 'tuition', which completely changes the meaning and makes the sentence nonsensical. While other parts like 'container' and 'air circulates properly' were translated correctly, the error in the main subject is too significant."
+            },
+            "BLEU": {
+                "score": 0.06150343144231885
+            }
+        }
+    },
+    {
+        "thai": "ควรให้น้ำทุเรียนที่มีดอกอยู่ในระยะกระดุมเท่าไร",
+        "english": "How much should I water durians at the Button Stage of flower development ?",
+        "predict": "How far should the flowering waterfall be in the bowl?",
+        "time_second": 0.4558877944946289,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.0,
+                "explanation": "The translation is completely wrong and nonsensical. Key errors include: 'ให้น้ำ' (to water) is mistranslated as 'waterfall'; 'ทุเรียน' (durian) is omitted; 'ระยะกระดุม' (Button Stage of flower development) is completely misinterpreted as 'in the bowl'; and 'เท่าไร' (how much) is mistranslated as 'how far'. The predicted translation conveys no discernible meaning from the original source."
+            },
+            "BLEU": {
+                "score": 0.04035011337465489
+            }
+        }
+    },
+    {
+        "thai": "เครื่องมือใดใช้วัดปริมาณน้ำหนักเนื้อแห้งในทุเรียน",
+        "english": "What tool is used to measure the amount of dry matter content in durian?",
+        "predict": "What kind of device uses the weight of dried meat in turkeys to measure weight?",
+        "time_second": 0.5875372886657715,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.15,
+                "explanation": "The translation contains critical errors that severely impact meaning preservation. 'ทุเรียน' (durian) is mistranslated as 'turkeys,' completely changing the subject and context. 'เนื้อแห้ง' (dry matter) is incorrectly rendered as 'dried meat,' and 'ปริมาณ' (amount) is omitted. The phrase 'to measure weight' at the end is also redundant and awkward. While it correctly identifies a question about a measuring device, the details are fundamentally wrong."
+            },
+            "BLEU": {
+                "score": 0.06690080689159478
+            }
+        }
+    },
+    {
+        "thai": "ควรทำการตัดแต่งช่อดอกบนกิ่งทุเรียนอย่างไร",
+        "english": "How should durian flower clusters be pruned on branches?",
+        "predict": "How should the flower trimming be done on the pupil's stems?",
+        "time_second": 0.51944899559021,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.15,
+                "explanation": "The translation fundamentally misunderstands \"ทุเรียน\" (durian), translating it as \"the pupil's,\" which completely changes the subject of the sentence and renders it nonsensical in the original context. Additionally, \"ช่อดอก\" (flower clusters) is simplified to \"flower,\" and \"กิ่ง\" (branches) is translated as \"stems,\" which is less accurate. The core meaning is lost due to the major mistranslation."
+            },
+            "BLEU": {
+                "score": 0.0891376552139813
+            }
+        }
+    },
+    {
+        "thai": "วิธีการใดที่สามารถป้องกันเพลี้ยแป้งในต้นทุเรียนได้ดี",
+        "english": "What is an effective method to prevent mealybugs in durian trees?",
+        "predict": "What is the best way to prevent frostbite in seedlings?",
+        "time_second": 0.455549955368042,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.2,
+                "explanation": "While the general question structure and the verb 'prevent' are correct, the translation completely mistranslates the specific pest ('เพลี้ยแป้ง' as 'frostbite' instead of 'mealybugs') and the specific plant ('ต้นทุเรียน' as 'seedlings' instead of 'durian trees'). These errors fundamentally change the meaning of the sentence, making the translation unhelpful and misleading."
+            },
+            "BLEU": {
+                "score": 0.1071174444166974
+            }
+        }
+    },
+    {
+        "thai": "ข้อกำหนดในการบรรจุทุเรียนส่งออกมีอะไรบ้าง",
+        "english": "What are the packaging requirements in durians for export?",
+        "predict": "What are the requirements for enrolling student exporters?",
+        "time_second": 0.4683492183685303,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.1,
+                "explanation": "The translation completely misunderstands the core subject of the sentence. It mistranslates 'บรรจุทุเรียน' (packaging durians) as 'enrolling student', leading to a fundamentally different and incorrect meaning. While 'requirements' and 'export' are correctly translated, their context is severely distorted due to the major errors in the key terms."
+            },
+            "BLEU": {
+                "score": 0.1888588859215946
+            }
+        }
+    },
+    {
+        "thai": "อะไรกระตุ้นให้ตาดอกทุเรียนงอก",
+        "english": "What triggers flower bud formation in durian trees?",
+        "predict": "What causes the eyelids to blossom?",
+        "time_second": 0.6894400119781494,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.05,
+                "explanation": "The translation is severely flawed. It completely misinterpreted 'ตาดอกทุเรียน' (durian flower bud) as 'the eyelids' and entirely missed the word 'ทุเรียน' (durian). While the initial 'What causes' is somewhat correct, the core meaning of the sentence is lost due to these critical mistranslations and omissions, rendering the output nonsensical in context."
+            },
+            "BLEU": {
+                "score": 0.05868924818816531
+            }
+        }
+    },
+    {
+        "thai": "ขั้นตอนใดเกี่ยวข้องกับการเตรียมต้นทุเรียนหลังเก็บเกี่ยว",
+        "english": "What steps are involved in post-harvest preparation for durian trees?",
+        "predict": "What steps are involved in the preparation of seedlings after harvest?",
+        "time_second": 0.4614880084991455,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.7,
+                "explanation": "The translation accurately captures the structure and most of the meaning, including 'What steps are involved in the preparation of' and 'after harvest'. However, it mistranslates 'ต้นทุเรียน' (durian trees) as 'seedlings'. Given the context of 'after harvest', which implies mature, fruit-bearing trees, 'seedlings' is an incorrect and misleading term, significantly altering the subject of the question."
+            },
+            "BLEU": {
+                "score": 0.3448444257953326
+            }
+        }
+    },
+    {
+        "thai": "ลักษณะใดบ้างที่บ่งบอกความสุกของทุเรียนได้",
+        "english": "How many characteristics indicate durian ripeness?",
+        "predict": "What are some of the characteristics that indicate the student's diligence?",
+        "time_second": 0.5017108917236328,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.1,
+                "explanation": "The model completely mistranslated the key terms 'ทุเรียน' (durian) as 'student' and 'ความสุก' (ripeness) as 'diligence'. While the initial phrase 'What are some of the characteristics that indicate...' has a correct structure, the fundamental errors in translating the core subject and concept lead to a sentence that is grammatically fluent but conveys an entirely different and incorrect meaning."
+            },
+            "BLEU": {
+                "score": 0.04456882760699063
+            }
+        }
+    },
+    {
+        "thai": "ขั้นตอนหลักในการจัดการผลทุเรียนหลังเก็บเกี่ยวมีอะไรบ้าง",
+        "english": "What are the key steps in post-harvest handling of durians?",
+        "predict": "What are some of the main steps in managing post-harvest results?",
+        "time_second": 0.5023272037506104,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.4,
+                "explanation": "The translation correctly identifies the question structure, 'steps', and 'post-harvest'. However, it critically mistranslates 'ผลทุเรียน' (durian fruit) as 'post-harvest results', completely omitting 'durians' and changing the subject of the sentence. This is a major meaning error that makes the translated question about a different topic. The use of 'managing' instead of 'handling' and 'some of' are minor deviations."
+            },
+            "BLEU": {
+                "score": 0.11390778025531022
+            }
+        }
+    },
+    {
+        "thai": "การจุ่มสารเคมีมาตรฐานเพื่อป้องกันเชื้อราในทุเรียนหลังเก็บเกี่ยวคืออะไร",
+        "english": "What is the standard chemical dip treatment used to prevent fungal decay in post-harvest durians?",
+        "predict": "Chemical contamination What are the standards for protecting nutrients in crops after harvesting?",
+        "time_second": 0.6088898181915283,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.05,
+                "explanation": "The translation is largely incorrect, severely mistranslating key terms and losing the original meaning. 'การจุ่มสารเคมีมาตรฐาน' (standard chemical dip treatment) is mistranslated as 'Chemical contamination'. 'เชื้อรา' (fungus/fungal decay) is incorrectly translated as 'nutrients'. 'ทุเรียน' (durians) is generalized to 'crops'. While 'after harvesting' is correct and it retains a question format, the core subject and purpose of the question are completely lost due to these fundamental errors."
+            },
+            "BLEU": {
+                "score": 0.03481501652859045
+            }
+        }
+    },
+    {
+        "thai": "คอนเทนเนอร์ชนิดใดที่แนะนำสำหรับการรักษาคุณภาพทุเรียนระหว่างการส่งออก",
+        "english": "What type of container is recommended to maintain durian quality during export?",
+        "predict": " What type of container is recommended for the maintenance of quality during shipment.",
+        "time_second": 0.6093389987945557,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.7,
+                "explanation": "The translation correctly captures the general question structure and the idea of maintaining quality during transport. However, it critically omits the specific noun 'durian' (ทุเรียน), which is a key part of the original source, making the quality maintenance generic rather than specific to durian. Additionally, 'shipment' is used instead of 'export', which is a less precise but acceptable term in this context. The phrase 'for the maintenance of quality' is also slightly less concise than 'to maintain quality'."
+            },
+            "BLEU": {
+                "score": 0.3934995962231127
+            }
+        }
+    },
+    {
+        "thai": "การฉีดพ่นปุ๋ยระหว่างที่ทุเรียนแตกใบอ่อนมีความสำคัญอย่างไร",
+        "english": "Why use foliar fertilizers during durian leaf flushing?",
+        "predict": "How important is the fertilizer spraying during the fracturing of the leaves?",
+        "time_second": 0.568429708480835,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.35,
+                "explanation": "The translation misses a crucial noun, 'durian', which is central to the context. More critically, it completely misinterprets the horticultural term 'แตกใบอ่อน' (leaf flushing/new leaf growth) as 'fracturing of the leaves', which is incorrect and nonsensical in this context. While some parts like 'fertilizer spraying' and 'during' are correct, the significant errors in core terminology and omission make the translation largely unhelpful and misleading."
+            },
+            "BLEU": {
+                "score": 0.03673526562988939
+            }
+        }
+    },
+    {
+        "thai": "ข้อกำหนดใบรับรองสุขอนามัยพืชสำหรับการส่งออกทุเรียนคืออะไร",
+        "english": "What are the phytosanitary certificate requirements for durian export?",
+        "predict": "What are the requirements for a plant health certificate for the export of turnips?",
+        "time_second": 0.5393359661102295,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.35,
+                "explanation": "The translation correctly identifies the general structure and the concept of 'requirements' and 'certificate'. 'Plant health certificate' is an acceptable, albeit less formal, translation of 'สุขอนามัยพืช'. However, the critical error is the translation of 'ทุเรียน' (durian) as 'turnips', which is a completely different item. This single factual error fundamentally changes the meaning and makes the translation misleading and incorrect, despite other parts being reasonable."
+            },
+            "BLEU": {
+                "score": 0.13834368456410945
+            }
+        }
+    },
+    {
+        "thai": "สำนักงานศุลกากรแห่งสาธารณรัฐประชาชนจีนมีบทบาทอย่างไรในการส่งออกทุเรียน",
+        "english": "What role does the GACC play in durian export?",
+        "predict": "How does the Ministry of Commerce of the People's Republic of China play a role in the export of scholarships?",
+        "time_second": 0.8531670570373535,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.05,
+                "explanation": "The translation contains two critical mistranslations: 'สำนักงานศุลกากร' (Customs Office) is incorrectly translated as 'Ministry of Commerce', and 'ทุเรียน' (durian) is completely mistranslated as 'scholarships'. These errors fundamentally change the meaning of the original sentence, making the prediction almost entirely incorrect."
+            },
+            "BLEU": {
+                "score": 0.04968018039415939
+            }
+        }
+    },
+    {
+        "thai": "อาการของโรครากเน่าในต้นทุเรียนมีอะไรบ้าง",
+        "english": "What are the symptoms of root rot in durian trees?",
+        "predict": "What are some of the symptoms of radishes in seedlings?",
+        "time_second": 0.45932865142822266,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.05,
+                "explanation": "The translation completely fails to capture the core meaning of the sentence. 'รากเน่า' (root rot) is incorrectly translated as 'radishes', and 'ต้นทุเรียน' (durian trees) is incorrectly translated as 'seedlings', missing the key 'durian' term entirely. While the initial phrase 'What are the symptoms of' is correct, the critical subject matter is completely erroneous, rendering the translation nonsensical and unusable."
+            },
+            "BLEU": {
+                "score": 0.19081654556856684
+            }
+        }
+    },
+    {
+        "thai": "จะวินิจฉัยโรคแอนแทรคโนสบนใบทุเรียนได้อย่างไร",
+        "english": "How can anthracnose be identified on durian leaves?",
+        "predict": " How to diagnose anotrachnosis on a sheet of paper?",
+        "time_second": 0.5044481754302979,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.15,
+                "explanation": "The translation retains the interrogative structure 'How to diagnose', which is correct. However, it makes significant errors in terminology and meaning: 'แอนแทรคโนส' (anthracnose) is mistranscribed as 'anotrachnosis', and 'ใบทุเรียน' (durian leaves) is incorrectly translated as 'a sheet of paper', completely distorting the context and meaning of the original sentence."
+            },
+            "BLEU": {
+                "score": 0.05522397783539471
+            }
+        }
+    },
+    {
+        "thai": "ความเสียหายทั่วไปที่เกิดจากหนอนเจาะเมล็ดทุเรียนมีอะไรบ้าง",
+        "english": "What kinds of common damage to durian are caused by seed borer larvae?",
+        "predict": "What is the most common damage caused by worms piercing turmeric seeds?",
+        "time_second": 0.5882792472839355,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.3,
+                "explanation": "The most significant error is the mistranslation of 'ทุเรียน' (durian) as 'turmeric seeds', which is a major factual error that completely changes the subject of the sentence. Additionally, 'ทั่วไป' (common/general) was translated as 'most common', adding a superlative not present in the original. While the sentence structure and parts like 'common damage caused by worms piercing' are reasonable, the core subject's misidentification severely impacts the meaning and accuracy."
+            },
+            "BLEU": {
+                "score": 0.08953363688807181
+            }
+        }
+    },
+    {
+        "thai": "ควรเก็บเกี่ยวทุเรียนหมอนทองที่มีอายุผลเท่าไร",
+        "english": "At what age should Monthong durian fruits be harvested?",
+        "predict": "How old are the golden plums that should be harvested?",
+        "time_second": 0.4562199115753174,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.2,
+                "explanation": "The model correctly translates the 'how old' and 'should be harvested' parts, indicating it understands the question's structure. However, it completely mistranslates 'ทุเรียนหมอนทอง' (Monthong durian) as 'golden plums'. This is a critical error, as it identifies the wrong fruit entirely, rendering the translation factually incorrect and misleading. The specific variety 'หมอนทอง' (Monthong) is also completely lost. The major terminology error significantly reduces the score."
+            },
+            "BLEU": {
+                "score": 0.14991106946711685
+            }
+        }
+    },
+    {
+        "thai": "ระบุลักษณะทางกายภาพสามข้อที่บ่งบอกถึงความสุกของทุเรียนได้",
+        "english": "List three physical traits that indicate durian ripeness.",
+        "predict": "Identify three physical characteristics that indicate a student's intensity.",
+        "time_second": 0.5304379463195801,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.25,
+                "explanation": "The translation correctly identifies the initial structure: 'Identify three physical characteristics that indicate'. However, it severely misinterprets the latter part of the sentence, translating 'durian ripeness' (ความสุกของทุเรียน) as 'a student's intensity'. This is a complete hallucination and a critical semantic error, changing the subject and core meaning of the sentence entirely."
+            },
+            "BLEU": {
+                "score": 0.12549310621989482
+            }
+        }
+    },
+    {
+        "thai": "จงอธิบายว่าการจุ่มสารเคมีช่วยป้องกันไม่ให้ผลเน่าเสียหลังเก็บเกี่ยวได้อย่างไร",
+        "english": "Explain how chemical dipping helps prevent post-harvest fruit rot.",
+        "predict": "Explain how the use of chemical fertilizers helps to prevent spoilage after harvest.",
+        "time_second": 0.6440129280090332,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.5,
+                "explanation": "The most significant error is the mistranslation of `การจุ่มสารเคมี` (chemical dipping) as 'the use of chemical fertilizers'. This fundamentally changes the meaning of the preventative method being discussed, as fertilizers are applied to aid growth, not typically for post-harvest dipping to prevent spoilage. While other parts of the translation ('Explain how', 'helps to prevent', 'after harvest') are accurate, the core action described is incorrect."
+            },
+            "BLEU": {
+                "score": 0.07474875887495341
+            }
+        }
+    },
+    {
+        "thai": "การจัดเกรดทุเรียนในโรงคัดบรรจุทำอย่างไร",
+        "english": "How is durian grading done in packing houses?",
+        "predict": "How does the graduation of students in the packing industry work?",
+        "time_second": 0.43331098556518555,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.05,
+                "explanation": "The translation fundamentally misunderstands the core concepts. 'การจัดเกรดทุเรียน' (durian grading) is completely mistranslated as 'graduation of students,' missing both the subject (durian) and the intended meaning of 'grading' in an agricultural context. The location 'โรงคัดบรรจุ' (packing houses) is vaguely rendered as 'packing industry,' but this minor inaccuracy is negligible compared to the major semantic errors. The output is largely irrelevant to the source."
+            },
+            "BLEU": {
+                "score": 0.04789232204309912
+            }
+        }
+    },
+    {
+        "thai": "ในการลงทะเบียนเป็นผู้ส่งออกทุเรียนไปจีน สวนจะต้องผ่านการรับรอง GAP และโรงคัดบรรจุจะต้องผ่านการรับรอง GMP หรือไม่",
+        "english": "In registering to export durians to China, are passing GAP and GMP standards required for orchards and packing houses, respectively?",
+        "predict": "To register as an exporter to China, the garden must pass GAP certification and the packaging plant must pass GMP certification or not.",
+        "time_second": 0.9375107288360596,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.5,
+                "explanation": "The translation preserves most of the meaning and core information, but it struggles significantly with the interrogative nature of the original Thai sentence (หรือไม่). The direct translation 'or not' appended to a declarative statement ('must pass') makes the English sound unidiomatic and awkward. The reference translation correctly transforms it into a natural question ('are... required...?'). Additionally, terms like 'garden' instead of 'orchards' and 'packaging plant' instead of 'packing houses' are acceptable but less precise, and 'durians' is omitted in the initial phrase, though implied by context."
+            },
+            "BLEU": {
+                "score": 0.06667489966054597
+            }
+        }
+    },
+    {
+        "thai": "ข้อกำหนดในการขอใบรับรองสุขอนามัยพืชสำหรับการส่งออกทุเรียนมีอะไรบ้าง",
+        "english": "What are the phytosanitary certificate requirements for durian export?",
+        "predict": "What are the requirements for applying for a plant health certificate for the export of vegetables?",
+        "time_second": 0.6455123424530029,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.4,
+                "explanation": "The translation correctly identifies the general structure of the question ('What are the requirements for applying for a certificate for export'). It translates 'ใบรับรองสุขอนามัยพืช' as 'plant health certificate', which is acceptable but less precise than 'phytosanitary certificate'. However, the major flaw is translating 'ทุเรียน' (durian) as 'vegetables', which is a significant factual error and fundamentally changes the subject of the inquiry, making the translation misleading and largely unhelpful for its intended purpose."
+            },
+            "BLEU": {
+                "score": 0.1203921753741131
+            }
+        }
+    },
+    {
+        "thai": "อาการใดบ่งบอกการติดเชื้อแอนแทรคโนสบนใบทุเรียน",
+        "english": "What symptoms indicate anthracnose infection on durian leaves?",
+        "predict": "What symptoms indicate an infection with trachnosis on the leaf?",
+        "time_second": 0.5343689918518066,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.35,
+                "explanation": "The translation correctly captures the initial query structure ('What symptoms indicate an infection?'). However, it critically misidentifies the specific disease, translating 'แอนแทรคโนส' (anthracnose) as 'trachnosis,' which is incorrect and misleading. Additionally, it omits the specific plant 'ทุเรียน' (durian) and loses the plurality/specificity of 'leaves' by translating 'ใบทุเรียน' as 'on the leaf.' These errors significantly impact the meaning and utility of the translation."
+            },
+            "BLEU": {
+                "score": 0.16590387014219712
+            }
+        }
+    },
+    {
+        "thai": "การขึ้นทะเบียนเป็นผู้ส่งออกทุเรียนและโรงคัดบรรจุที่ได้รับการรับรองจะมีผลเป็นระยะเวลากี่ปี",
+        "english": "How long is the registration valid for durian exporters and packing houses?",
+        "predict": "Registration as an exporter of certified training and packaging equipment will be valid for a period of several years.",
+        "time_second": 0.7421061992645264,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.25,
+                "explanation": "The translation fundamentally misinterprets key entities and the sentence's intent. It incorrectly translates 'ทุเรียน' (durian) as 'certified training' and 'โรงคัดบรรจุ' (packing houses) as 'packaging equipment'. Most critically, it changes the interrogative 'กี่ปี' (how many years/how long) into a declarative statement 'several years', completely altering the meaning from a question to an assertion. While 'Registration' and the concept of 'validity period' are present, the major factual and grammatical errors lead to a very poor translation quality."
+            },
+            "BLEU": {
+                "score": 0.042377131997527843
+            }
+        }
+    },
+    {
+        "thai": "การจุ่มสารเคมีเพื่อป้องกันการเน่าเสียของผลหลังเก็บเกี่ยวมีขั้นตอนใดบ้าง",
+        "english": "What is the chemical dipping procedure to prevent post-harvest rot?",
+        "predict": "What are some of the steps involved in applying chemical fertilizers to prevent spoilage of post-harvest crops?",
+        "time_second": 0.7977321147918701,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.35,
+                "explanation": "The translation correctly identifies that the question is about 'steps involved' and 'to prevent spoilage of post-harvest crops'. However, it critically misinterprets 'การจุ่มสารเคมี' (chemical dipping). The model translates this as 'applying chemical fertilizers', which is a significant semantic error. 'จุ่ม' specifically means 'dipping' or 'immersion', not a general 'applying'. Furthermore, 'สารเคมี' means 'chemical substance', not specifically 'chemical fertilizers' (which would be 'ปุ๋ยเคมี'). This misunderstanding of the core action and the type of chemical fundamentally alters the meaning of the original sentence, describing a different and contextually illogical process."
+            },
+            "BLEU": {
+                "score": 0.05875148471810145
+            }
+        }
+    },
+    {
+        "thai": "ลักษณะภายนอกใดของผลทุเรียนสุกที่ใช้ในการตัดสินใจเก็บเกี่ยว",
+        "english": "What are the external characteristics of ripe durian used to determine harvest readiness?",
+        "predict": " Any external feature of the harvest used to make harvest decisions.",
+        "time_second": 0.4923970699310303,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.35,
+                "explanation": "The model fails to accurately translate \"ผลทุเรียนสุก\" (ripe durian fruit), instead incorrectly stating \"of the harvest\" as the source of the external features. This significantly alters the core meaning. While it correctly identifies \"external feature\" and \"harvest decisions,\" the crucial subject (ripe durian) is lost. The translation of \"ใด\" (what) to \"Any\" is also less natural for a question."
+            },
+            "BLEU": {
+                "score": 0.07545339613823572
+            }
+        }
+    },
+    {
+        "thai": "วิธีการตัดแต่งที่แนะนำก่อนทุเรียนออกดอกคือวิธีใด",
+        "english": "What is the recommended pruning method before durian flowering?",
+        "predict": "What is the method of cutting that was suggested before the class?",
+        "time_second": 0.5075838565826416,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.2,
+                "explanation": "The translation suffers from a critical error by misinterpreting 'ทุเรียนออกดอก' (durian flowering) as 'the class'. This completely changes the meaning and context of the sentence, making it nonsensical in relation to the original. While some general words like 'method' and 'before' are correctly translated, the core subject and action are lost."
+            },
+            "BLEU": {
+                "score": 0.13674406678232565
+            }
+        }
+    },
+    {
+        "thai": "วัตถุประสงค์หลักในการหุ้มผลทุเรียนคืออะไร",
+        "english": "What is the main purpose of bagging durian fruit?",
+        "predict": "What is the primary purpose of student achievement?",
+        "time_second": 0.4032399654388428,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.1,
+                "explanation": "The translation correctly identifies the question structure ('What is the primary purpose of...') and a synonym for 'main purpose'. However, the core subject 'ในการหุ้มผลทุเรียน' (of bagging durian fruit) is completely mistranslated as 'of student achievement'. This is a severe and fundamental error that changes the entire meaning of the sentence, making it nonsensical and irrelevant to the original."
+            },
+            "BLEU": {
+                "score": 0.2090067144241745
+            }
+        }
+    },
+    {
+        "thai": "สาเหตุทั่วไปที่ทำให้ผลทุเรียนร่วงระหว่างระยะแรกของการพัฒนาผลคืออะไรบ้าง",
+        "english": "What are the common causes of fruit drop during early fruit development in durians?",
+        "predict": "What are some of the most common causes of falling pupils during the first stage of development?",
+        "time_second": 0.6225008964538574,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.15,
+                "explanation": "The translation completely misunderstands the core subject, translating 'ผลทุเรียนร่วง' (durian fruit drop) as 'falling pupils,' which is a severe and nonsensical error. While it retains the question structure and correctly translates 'common causes,' the fundamental meaning about durian agriculture is lost, rendering the translation largely incorrect."
+            },
+            "BLEU": {
+                "score": 0.1164394847706997
+            }
+        }
+    },
+    {
+        "thai": "จงอธิบายว่าการจุ่มสารเคมีช่วยป้องกันไม่ให้ผลเน่าเสียหลังเก็บเกี่ยวได้อย่างไร",
+        "english": "Explain how chemical dipping helps prevent post-harvest fruit rot.",
+        "predict": "Explain how the use of chemical fertilizers helps to prevent spoilage after harvest.",
+        "time_second": 0.6426470279693604,
+        "metric": {
+            "LLM-as-a-judge": {
+                "score": 0.6,
+                "explanation": "The translation correctly captures the overall structure ('Explain how X helps prevent Y after Z'). However, it makes a significant error in translating 'การจุ่มสารเคมี' (chemical dipping) as 'the use of chemical fertilizers'. This fundamentally changes the method of prevention. Additionally, 'ผลเน่าเสีย' (fruit rot) is simplified to 'spoilage', losing the specific mention of 'fruit', and 'post-harvest' is less idiomatically translated as 'after harvest', though not incorrect."
+            },
+            "BLEU": {
+                "score": 0.07474875887495341
+            }
+        }
+    }
+]
